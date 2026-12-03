@@ -6,6 +6,7 @@ Her kullanım için tarih, araç veya kaynak, amaç, kullanım biçimi ve öğre
 |---|---|---|---|---|---|
 | 2026-11-27 | 1. Proje altyapısı | Altyapı oluşturma | OpenAI Codex | Ödev PDF'sini okumak, modül şablonları ve ortak modelleri hazırlamak, proje belgelerini düzenlemek | İnceleme bekleniyor |
 | 2026-12-04 | 2. Brute Force | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Kaba kuvvet yaklaşımını gözden geçirmek, öğrencinin yazdığı bit maskeleme kodunu `solve` arayüzüne uyarlamak ve el örnekleriyle doğrulamak | Öğrenci kodu yazdı ve doğrulama sonuçlarını inceledi |
+| 2026-12-04 | 3. Greedy | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Değer/ağırlık oranına göre açgözlü yaklaşımı ve karşı örneği incelemek, öğrencinin yazdığı kodu `solve` arayüzüne uyarlayıp doğrulamak | Öğrenci kodu yazdı ve kaba kuvvet karşılaştırmasını inceledi |
 | | | Kavram öğrenme | | | |
 | | | Kod inceleme | | | |
 | | | Hata ayıklama | | | |

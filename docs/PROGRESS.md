@@ -8,6 +8,7 @@
 - [x] Python 3.14.5 sanal ortamı ve Matplotlib kuruldu. Matplotlib'in bellek içinde PNG üretebildiği doğrulandı.
 - [x] Python dosyaları Python 3.11 sözdizimiyle denetlendi ve modüller içe aktarıldı. `unittest` tamamlanmamış doğruluk testi şablonunu keşfetti ve beklenen şekilde atladı.
 - [x] Aşama 2. `algorithms/brute_force.py` içinde bit maskeleme ile kaba kuvvet (`solve`) uygulandı; küçük el örnekleri, boş girdi ve sıfır kapasite ile doğrulandı.
+- [x] Aşama 3. `algorithms/greedy.py` içinde değer/ağırlık oranına göre açgözlü çözüm (`solve`) uygulandı; uç durumlar ve en iyi çözümden sapma gösteren karşı örnek (`90` vs `60`) kaba kuvvetle doğrulandı.
 
 ## Devam eden görevler
 
@@ -15,7 +16,7 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşamalar 3–6. Kalan dört çözüm işlevinin (Greedy, Backtracking, Top-Down DP, Bottom-Up DP) öğrenci tarafından uygulanması.
+- [ ] Aşamalar 4–6. Kalan üç çözüm işlevinin (Backtracking, Top-Down DP, Bottom-Up DP) öğrenci tarafından uygulanması.
 - [ ] Aşamalar 7–8. Veri üretimi ve otomatik doğruluk testleri.
 - [ ] Aşamalar 9–10. Ölçümler, grafikler ve deneysel analiz.
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
@@ -35,4 +36,4 @@
 
 ## Bir sonraki adım
 
-Aşama 3'te `algorithms/greedy.py` içindeki `solve` işlevini yaz. Değer/ağırlık oranına göre seçim yap, sonuçları doğrula ve kaba kuvvetten farklı sonuç verdiği bir karşı örneği incele.
+Aşama 4'te `algorithms/backtracking.py` içindeki `solve` işlevini yaz. Kapasite budamasını ve kesirli sırt çantası üst sınır budamasını ekle, küçük örneklerde en iyi değerin kaba kuvvetle eşleştiğini doğrula.

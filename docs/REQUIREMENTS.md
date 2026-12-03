@@ -8,7 +8,7 @@ Kaynak [Algoritma Analizi ödev yönergesi, Konu 2](../../AA_Proje_Konu2_Sirt_Ca
 
 - [ ] Tamsayı ağırlıklı ve değerli `n` nesne için tek bir `W` kapasiteli 0/1 sırt çantası problemini modelle. Her nesne için seçme veya seçmeme kararı ver.
 - [x] Kaba kuvvetle tüm alt kümeleri dene.
-- [ ] Değer/ağırlık oranına göre açgözlü seçim yap.
+- [x] Değer/ağırlık oranına göre açgözlü seçim yap.
 - [ ] Budamalı geri izlemeyi uygula ve kesirli sırt çantası çözümünü üst sınır olarak kullan.
 - [ ] Dinamik programlamayı yukarıdan aşağı belleklemeli (memoization) ve aşağıdan yukarı tablolu (tabulation) olarak gerçekleştir.
 - [x] Tek bir uygulama dili seç. PDF'nin izin verdiği C, C++, Java ve Python arasından Python seçildi. PDF hazır optimizasyon kütüphanelerine yalnızca sonuç doğrulamada izin veriyor.

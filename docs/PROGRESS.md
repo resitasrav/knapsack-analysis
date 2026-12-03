@@ -11,6 +11,7 @@
 - [x] Aşama 3. `algorithms/greedy.py` içinde değer/ağırlık oranına göre açgözlü çözüm (`solve`) uygulandı; uç durumlar ve en iyi çözümden sapma gösteren karşı örnek (`90` vs `60`) kaba kuvvetle doğrulandı.
 - [x] Aşama 4. `algorithms/backtracking.py` içinde kapasite ve kesirli sırt çantası üst sınır budamalı geri izleme (`solve`) uygulandı; el örnekleri, uç durumlar ve 50 rastgele örnekte kaba kuvvetle birebir eşleştiği doğrulandı.
 - [x] Aşama 5. `algorithms/dp_top_down.py` içinde belleklemeli (memoization) dinamik programlama ve seçim geri çıkarımı uygulandı; 50 rastgele örnekte kaba kuvvetle tam eşleşme ve `n = 1000, W = 1000` özyineleme derinliği doğrulandı. Elle deneme için `deneme.py` ve `test_calistir.bat` eklendi.
+- [x] Aşama 6. `algorithms/dp_bottom_up.py` içinde tablolu (tabulation) dinamik programlama ve seçim geri çıkarımı uygulandı; 50 rastgele örnekte kaba kuvvetle ve `n = 1000, W = 1000` örneğinde Top-Down DP ile tam eşleşme doğrulandı. Beş algoritmanın tamamı tamamlandı.
 
 ## Devam eden görevler
 
@@ -18,7 +19,6 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşama 6. Son çözüm işlevinin (Bottom-Up DP) öğrenci tarafından uygulanması.
 - [ ] Aşamalar 7–8. Veri üretimi ve otomatik doğruluk testleri.
 - [ ] Aşamalar 9–10. Ölçümler, grafikler ve deneysel analiz.
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
@@ -38,4 +38,4 @@
 
 ## Bir sonraki adım
 
-Aşama 6'da `algorithms/dp_bottom_up.py` içindeki `solve` işlevini tablolu (tabulation) dinamik programlama ve seçim geri çıkarımıyla yaz, küçük örneklerde kaba kuvvetle ve büyük örneklerde Top-Down DP ile eşleştiğini doğrula.
+Aşama 7'de `utils/data_generator.py` içinde ilişkisiz (uncorrelated) ve güçlü ilişkili (strongly correlated) tekrarlanabilir rastgele veri üretimini yaz.

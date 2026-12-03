@@ -2,7 +2,7 @@
 
 Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Algoritma Analizi dersi için bireysel Python projesi. Kaba kuvvet, açgözlü seçim, budamalı geri izleme ve dinamik programlamanın iki sürümü aynı problem üzerinde karşılaştırılacak.
 
-**Güncel durum** · Aşamalar 1–9 tamamlandı: beş algoritma, veri üreteci, 102 örnekli otomatik doğruluk testleri ve 630 ölçümlü performans deneyleri (`results/benchmark_results.csv`) tamamlandı. Grafikler, robotik uygulaması ve rapor aşamaları sırada.
+**Güncel durum** · Aşamalar 1–10 tamamlandı: beş algoritma, veri üreteci, 102 örnekli otomatik testler, 630 ölçümlü deney verisi, 4 Matplotlib grafiği ve kuramsal oran tabloları hazır. Sadece robotik uygulaması (Aşama 11) ve rapor/sunum (Aşama 12) kaldı.
 
 ## Kurulum ve çalıştırma
 
@@ -56,4 +56,4 @@ Her çözücü `solve(items: list[Item], capacity: int) -> Result` arayüzünü 
 - [İlerleme kaydı](docs/PROGRESS.md) ve [kuramsal analiz taslağı](docs/THEORY.md)
 - [Yapay zekâ kullanım kaydı](docs/AI_USAGE.md) ve [rapor şablonu](docs/report.md)
 
-Sıradaki geliştirme adımı `experiments/plot_results.py` ile süre–`n` grafiklerini ve kuramsal oran tablolarını üretmektir.
+Sıradaki geliştirme adımı `application/components.csv` ve `application/budget_selection.py` ile en az 30 gerçek robotik komponent üzerinden bütçe seçimi uygulamasını tamamlamaktır.

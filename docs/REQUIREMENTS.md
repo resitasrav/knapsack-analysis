@@ -30,8 +30,8 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 ### Deneysel analiz (s. 1, §2 ve §4)
 
 - [x] Çalışma sürelerini ve açgözlü çözümün en iyi değerden yüzde sapmasını ölç.
-- [ ] Her girdi türü için süre–`n` grafiği çiz ve girdi türlerine göre sonuçları karşılaştır.
-- [ ] Ölçülen sürelerin öngörülen fonksiyonlara (`2^n`, `nW`, `n log n`) oranlarını tablo halinde ver.
+- [x] Her girdi türü için süre–`n` grafiği çiz ve girdi türlerine göre sonuçları karşılaştır.
+- [x] Ölçülen sürelerin öngörülen fonksiyonlara (`2^n`, `nW`, `n log n`) oranlarını tablo halinde ver.
 - [ ] Kaba kuvvetin hangi `n` değerinden sonra kullanılamaz hale geldiğini ve açgözlü çözümün ne zaman tercih edilebileceğini tartış. Üstel ve sözde polinom davranışı somut girdilerle karşılaştır.
 
 ### Kuramsal analiz (s. 1, §2 ve §4)

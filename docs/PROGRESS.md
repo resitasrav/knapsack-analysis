@@ -15,6 +15,7 @@
 - [x] Aşama 7. `utils/data_generator.py` içinde yerel `random.Random(seed)` ile ilişkisiz (`uncorrelated`) ve güçlü ilişkili (`strongly_correlated`) tekrarlanabilir veri üretimi uygulandı ve doğrulandı.
 - [x] Aşama 8. `tests/test_correctness.py` içinde uç durumlar, karşı örnek ve 102 rastgele örnekte (`n ≤ 20`, iki veri türü) `brute_force` referanslı otomatik doğruluk testleri uygulandı; `unittest discover -v` 3.45 saniyede `OK` verdi.
 - [x] Aşama 9. `utils/metrics.py` ve `experiments/benchmark.py` uygulandı; iki veri türü, 16 `(n, W)` koşulu ve 5 tekrarla toplam 630 ölçüm `results/benchmark_results.csv` dosyasına kaydedildi. Kesin algoritmalar tüm satırlarda birebir eşleşti.
+- [x] Aşama 10. `experiments/plot_results.py` tamamlandı; `results/graphs/` altına 4 yüksek çözünürlüklü PNG grafiği (`runtime_vs_n_uncorrelated.png`, `runtime_vs_n_strongly_correlated.png`, `pseudo_polynomial_n250.png`, `greedy_deviation.png`) ve `results/ratio_tables.md` kuramsal oran tabloları üretildi.
 
 ## Devam eden görevler
 
@@ -22,7 +23,6 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşama 10. Grafikler, kuramsal oran tabloları ve deneysel analiz (`experiments/plot_results.py`).
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
 - [ ] Aşama 12. Kuramsal analiz, rapor ve sözlü anlatım.
 
@@ -40,4 +40,4 @@
 
 ## Bir sonraki adım
 
-Aşama 10'da `experiments/plot_results.py` ile `results/benchmark_results.csv` verilerinden süre–`n` grafiklerini (`results/graphs/` altına) ve kuramsal fonksiyonlara (`2^n`, `nW`, `n log n`) oran tablolarını üret.
+Aşama 11'de `application/components.csv` (en az 30 gerçek robotik komponent, fiyat kaynağı ve fayda puanı) ve `application/budget_selection.py` ile aynı bütçede açgözlü ve en iyi çözümleri karşılaştır.

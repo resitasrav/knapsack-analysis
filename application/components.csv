@@ -1,1 +1,51 @@
 id,name,price_try,benefit_score,source_url,price_date
+MIKROE-4412,CLICKER 4 for STM32F767BI,3002,95,https://www.mikroe.com/clicker-4-for-stm32f767bi,2026-11-28
+MIKROE-6423,Pi 5 Click Shield,1527,75,https://www.mikroe.com/pi-5-click-shield,2026-11-28
+MIKROE-2882,mikroBUS Shuttle,356,65,https://www.mikroe.com/mikrobus-shuttle,2026-11-28
+MIKROE-2880,Shuttle Click,356,60,https://www.mikroe.com/shuttle-click,2026-11-28
+MIKROE-6369,Smart DOF 4 Click,2137,95,https://www.mikroe.com/smart-dof-4-click,2026-11-28
+MIKROE-5286,Proximity 16 Click,1781,94,https://www.mikroe.com/proximity-16-click,2026-11-28
+MIKROE-4492,LightRanger 8 Click,1272,83,https://www.mikroe.com/lightranger-8-click,2026-11-28
+MIKROE-3168,Load Cell Click,712,75,https://www.mikroe.com/load-cell-click,2026-11-28
+MIKROE-4922,Temp&Hum 19 Click,896,43,https://www.mikroe.com/temp-hum-19-click,2026-11-28
+MIKROE-6839,Hall Current 23 Click,2493,55,https://www.mikroe.com/hall-current-23-click,2026-11-28
+MIKROE-5981,DIGI Isolator 2 Click,2392,90,https://www.mikroe.com/digi-isolator-2-click,2026-11-28
+MIKROE-5539,Relay 4 Click,1069,65,https://www.mikroe.com/relay-4-click,2026-11-28
+MIKROE-4416,Watchdog Click,407,88,https://www.mikroe.com/watchdog-click,2026-11-28
+MIKROE-6848,I2C MUX 9 Click,1018,85,https://www.mikroe.com/i2c-mux-9-click,2026-11-28
+MIKROE-6316,RS485 Isolator 4 Click,1170,85,https://www.mikroe.com/rs485-isolator-4-click,2026-11-28
+MIKROE-5803,ESP8684 Click,2086,45,https://www.mikroe.com/esp8684-click,2026-11-28
+MIKROE-3078,RGB Driver Click,967,82,https://www.mikroe.com/rgb-driver-click,2026-11-28
+MIKROE-6370,Buzzer Click,560,78,https://www.mikroe.com/buzzer-click,2026-11-28
+MIKROE-4185,Accel 14 Click,3511,58,https://www.mikroe.com/accel-14-click,2026-11-28
+MIKROE-1197,Thermo Click,1781,50,https://www.mikroe.com/thermo-click,2026-11-28
+MIKROE-4810,Power Monitor Click,1272,86,https://www.mikroe.com/power-monitor-click,2026-11-28
+MIKROE-6601,Ultrasonic 4 Click,1985,75,https://www.mikroe.com/ultrasonic-4-click,2026-11-28
+MIKROE-6888,Angle 11 Click,967,45,https://www.mikroe.com/angle-11-click,2026-11-28
+MIKROE-1999,Line Follower Click,916,52,https://www.mikroe.com/line-follower-click,2026-11-28
+MIKROE-3213,Color 8 Click,916,50,https://www.mikroe.com/color-8-click,2026-11-28
+MIKROE-5441,Mikromedia HMI 7 Capacitive,13689,70,https://www.mikroe.com/mikromedia-hmi-7-capacitive,2026-11-28
+EXT-01,Raspberry Pi 5 8GB,11966,100,https://www.robotistan.com/raspberry-pi-5-8gb,2026-12-04
+EXT-02,NVIDIA Jetson Orin Nano Developer Kit,54159,85,https://www.robotistan.com/nvidia-jetson-orinnano-developerkit-en,2026-12-04
+EXT-03,Slamtec C1 LiDAR,4475,96,https://www.robotistan.com/slamtec-c1-lazer-tarayici,2026-12-04
+EXT-04,RPLIDAR A2M12,15406,94,https://www.robotistan.com/a2m12-rplidar-360-lazer-tarayici,2026-12-04
+EXT-05,RPLIDAR S2,26156,95,https://www.robotistan.com/s2-rplidar-360-lazer-tarayici,2026-12-04
+EXT-06,12-24V 200RPM 60mm redüktörlü motor,1692,93,https://www.robotistan.com/12-24v-200rpm-60mm-dc-reduktorlu-motor,2026-12-04
+EXT-07,12V 25mm 1360 RPM DC motor,253,55,https://www.robotistan.com/12v-25mm-1360-rpm-reduktorlu-dc-motor,2026-12-04
+EXT-08,12V 300mm 1500N lineer aktüatör,1861,86,https://www.robotistan.com/12vdc-300mm-lineer-aktuator,2026-12-04
+EXT-09,Raspberry Pi AI Kamera,4967,85,https://www.robotistan.com/raspberry-pi-ai-kamera-1,2026-12-04
+EXT-10,Raspberry Pi AI HAT+ 26T,7089,65,https://www.robotistan.com/raspberry-pi-elektronik-kartlar,2026-12-04
+EXT-11,Raspberry Pi Camera V2 NoIR,1121,85,https://www.robotistan.com/raspberry-pi-elektronik-kartlar,2026-12-04
+EXT-12,Raspberry Pi Touch Display 2 10.1 inç,5011,62,https://www.robotistan.com/raspberry-pi-1,2026-12-04
+EXT-13,Raspberry Pi Pico H,328,72,https://www.robotistan.com/raspberry-pi-1,2026-12-04
+EXT-14,BTS7960B motor sürücü,256,75,https://www.robotistan.com/motor-surucu-karti,2026-12-04
+EXT-15,TB6612FNG motor sürücü,119,53,https://www.robotistan.com/motor-surucu-karti,2026-12-04
+EXT-16,Tic T825 step motor sürücü,4612,60,https://www.robotistan.com/motor-surucu-karti,2026-12-04
+EXT-17,5-35V 15A çift motor sürücü,1146,82,https://www.robotistan.com/motor-surucu-karti,2026-12-04
+EXT-18,TFmini-S LiDAR,2929,76,https://www.robotistan.com/lazer-lidar-sensor,2026-12-04
+EXT-19,TF02-Pro LiDAR,6093,70,https://www.robotistan.com/lazer-lidar-sensor,2026-12-04
+EXT-20,MPU6050 GY-521,124,65,https://www.robotistan.com/otonom-arac,2026-12-04
+EXT-21,LJ18A3-8-Z/BY endüktif sensör,173,83,https://www.robotistan.com/otonom-arac,2026-12-04
+EXT-22,REX mobil robot platformu,421,54,https://www.robotistan.com/otonom-arac,2026-12-04
+EXT-23,Pilli Batarya 25.6V 30Ah LiFePO4,9730,98,https://www.pillibatarya.com.tr/24-volt-30-amper-lifepo4-batarya,2026-12-04
+EXT-24,GY-VL53L0XV2 ToF,186,70,https://www.robolinkmarket.com/gy-vl53l0xv2-lazer-mesafe-olcme-sensoru-940nm,2026-12-04

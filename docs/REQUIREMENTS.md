@@ -44,7 +44,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 ### Gerçek uygulama, rapor ve teslim (s. 1, §3 ve s. 2, §5–8)
 
-- [ ] En az 30 gerçek seçenek içeren bir seçim problemi modelle ve en iyi çözümle açgözlü çözümü karşılaştır.
+- [x] En az 30 gerçek seçenek içeren bir seçim problemi modelle ve en iyi çözümle açgözlü çözümü karşılaştır.
 - [ ] Teslim için ödev raporunu ve yazılımı/kodu hazırla. Rapor; kapak sayfası, içindekiler, giriş, yöntem, bulgular, sonuç ve kaynakça bölümlerini içersin.
 - [ ] Çalışmayı bireysel ve özgün hazırla. Yararlanılan kaynakları ve yapay zekânın kaynağını ve kullanım biçimini belirt. Algoritma kodlarını, analizleri ve yorumları öğrenci olarak hazırla.
 - [ ] Değerlendirmedeki sözlü anlatıma hazırlan. Ağırlıklar kuramsal analiz %15, gerçekleme ve otomatik testler %15, deneysel çalışma ve yorum %15, uygulama %15, rapor ve sözlü anlatım %40.
@@ -57,7 +57,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 - [x] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
 - [x] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.
 - [ ] Kuramsal bölümde örtüşen alt problemleri (overlapping subproblems) işle.
-- [ ] Robotik uygulamasında seçenek olarak komponenti, ağırlık olarak fiyatı, değer olarak öğrencinin belirlediği fayda puanını ve kapasite olarak satın alma bütçesini kullan. Fiyatları gerçek kaynaklardan topla ve fayda puanı ölçütlerini kaydet.
+- [x] Robotik uygulamasında seçenek olarak komponenti, ağırlık olarak fiyatı, değer olarak öğrencinin belirlediği fayda puanını ve kapasite olarak satın alma bütçesini kullan. Fiyatları gerçek kaynaklardan topla ve fayda puanı ölçütlerini kaydet.
 - [x] Python 3.11 veya üzerini, `unittest` şablonunu, Matplotlib bağımlılık bildirimini ve Git deposunu hazırla. Projede optimizasyon kütüphanesi kullanımından kaçın.
 
 ## İsteğe bağlı deney önerisi

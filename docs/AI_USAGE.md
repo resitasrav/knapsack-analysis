@@ -14,6 +14,7 @@ Her kullanım için tarih, araç veya kaynak, amaç, kullanım biçimi ve öğre
 | 2026-12-04 | 8. Otomatik doğruluk testleri | Kod inceleme / Doğrulama | Antigravity (Gemini) | 102 rastgele örnek ve uç durum testlerini içeren `unittest` dosyasını inceleyip çalıştırmak | Öğrenci testleri yazdı ve `unittest` sonuçlarını doğruladı |
 | 2026-12-04 | 9. Performans deneyleri | Kod inceleme / Deney yürütme | Antigravity (Gemini) | `metrics.py` ve `benchmark.py` kodlarını incelemek, deney matrisini çalıştırıp 630 ölçümü CSV çıktısında doğrulamak | Öğrenci kodları yazdı ve deney özetlerini inceledi |
 | 2026-12-04 | 10. Grafikler ve analiz | Yardımcı betik tamamlama / Görsel doğrulama | Antigravity (Gemini) | `plot_results.py` içindeki kesik kalan grafik/tablo kısmını tamamlamak, 4 PNG grafiğini ve kuramsal oran tablolarını üretip görsel olarak kontrol etmek | Öğrenci grafik yapısını oluşturdu, üretilen grafikleri ve tabloları inceledi |
+| 2026-12-04 | 11. Gerçek hayat uygulaması | Kod inceleme / Proje entegrasyonu | Antigravity (Gemini) | Öğrencinin 50 ürünlü `components.csv` verisini kontrol etmek ve `budget_selection.py` dosyasını projenin doğrulanmış `greedy`/`dp_bottom_up` ve `metrics` modülleriyle bütünleştirmek | Öğrenci gerçek verileri ve başlangıç betiğini hazırladı, entegre çıktıyı inceledi |
 | | | Kavram öğrenme | | | |
 | | | Kod inceleme | | | |
 | | | Hata ayıklama | | | |

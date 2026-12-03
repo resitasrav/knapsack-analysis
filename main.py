@@ -2,9 +2,16 @@
 
 
 def main() -> None:
-    """Parametre almadan projenin güncel çalışma durumunu gösterir."""
-    print("0/1 Sırt Çantası Projesi")
-    print("Aşama 1: Altyapı hazır. Çözüm algoritmaları henüz uygulanmadı.")
+    """Projenin özet durumunu ve çalıştırma komutlarını gösterir."""
+    print("0/1 Sırt Çantası Problemi — Algoritma Analizi Projesi")
+    print("Durum: Beş algoritma, testler, deneyler, grafikler ve robotik uygulama hazır.")
+    print()
+    print("Çalıştırma komutları (knapsack-analysis dizininden):")
+    print("  - Otomatik doğruluk testleri : python -m unittest discover -v")
+    print("  - El örnekleri karşılaştırma : python deneme.py")
+    print("  - Performans deneyleri (CSV) : python -m experiments.benchmark")
+    print("  - Grafikler ve oran tabloları: python -m experiments.plot_results")
+    print("  - Robotik komponent seçimi   : python -m application.budget_selection")
 
 
 if __name__ == "__main__":

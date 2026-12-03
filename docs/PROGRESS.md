@@ -16,6 +16,7 @@
 - [x] Aşama 8. `tests/test_correctness.py` içinde uç durumlar, karşı örnek ve 102 rastgele örnekte (`n ≤ 20`, iki veri türü) `brute_force` referanslı otomatik doğruluk testleri uygulandı; `unittest discover -v` 3.45 saniyede `OK` verdi.
 - [x] Aşama 9. `utils/metrics.py` ve `experiments/benchmark.py` uygulandı; iki veri türü, 16 `(n, W)` koşulu ve 5 tekrarla toplam 630 ölçüm `results/benchmark_results.csv` dosyasına kaydedildi. Kesin algoritmalar tüm satırlarda birebir eşleşti.
 - [x] Aşama 10. `experiments/plot_results.py` tamamlandı; `results/graphs/` altına 4 yüksek çözünürlüklü PNG grafiği (`runtime_vs_n_uncorrelated.png`, `runtime_vs_n_strongly_correlated.png`, `pseudo_polynomial_n250.png`, `greedy_deviation.png`) ve `results/ratio_tables.md` kuramsal oran tabloları üretildi.
+- [x] Aşama 11. `application/components.csv` (50 gerçek robotik komponent, fiyat, fayda puanı, kaynak URL ve tarih) ve projenin doğrulanmış `greedy`/`dp_bottom_up` çözücülerini kullanan `application/budget_selection.py` tamamlandı; `127.218 TL` (`3453` vs `3478`, `+25` fayda, `%0.72` sapma) ve `25.000 TL` (`2084` vs `2116`, `+32` fayda, `%1.51` sapma) bütçelerinde doğrulandı.
 
 ## Devam eden görevler
 
@@ -23,14 +24,13 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
 - [ ] Aşama 12. Kuramsal analiz, rapor ve sözlü anlatım.
 
 ## Alınan teknik kararlar
 
 - Her çözücü `solve(items, capacity)` imzasını ve ortak `Result` modelini kullanacak. `Item` nesneleri değişmez ve tamsayı kimlik taşır. Sonuçta seçilen `Item` nesnelerinin listesi tutulur.
 - Çalışma süresi, çözücü çağrısı çevresinde ölçülecek.
-- Robotik uygulamasında CSV fiyatı TL cinsinden tutulacak. Çözüm girdisindeki fiyat ve bütçe tamsayı kuruş olacak.
+- Robotik uygulamasında CSV fiyatı ve bütçe, tüm 50 ürün fiyatı tam sayı TL olduğu için doğrudan tamsayı TL olarak kullanıldı.
 
 ## Karşılaşılan sorunlar ve teknik riskler
 
@@ -40,4 +40,4 @@
 
 ## Bir sonraki adım
 
-Aşama 11'de `application/components.csv` (en az 30 gerçek robotik komponent, fiyat kaynağı ve fayda puanı) ve `application/budget_selection.py` ile aynı bütçede açgözlü ve en iyi çözümleri karşılaştır.
+Aşama 12'de `docs/THEORY.md` ve `docs/report.md` dosyalarını kuramsal analiz, deneysel bulgular, gerçek uygulama sonuçları ve kaynakça ile tamamla; ardından sözlü anlatıma hazırlan.

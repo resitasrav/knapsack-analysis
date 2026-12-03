@@ -14,6 +14,7 @@
 - [x] Aşama 6. `algorithms/dp_bottom_up.py` içinde tablolu (tabulation) dinamik programlama ve seçim geri çıkarımı uygulandı; 50 rastgele örnekte kaba kuvvetle ve `n = 1000, W = 1000` örneğinde Top-Down DP ile tam eşleşme doğrulandı. Beş algoritmanın tamamı tamamlandı.
 - [x] Aşama 7. `utils/data_generator.py` içinde yerel `random.Random(seed)` ile ilişkisiz (`uncorrelated`) ve güçlü ilişkili (`strongly_correlated`) tekrarlanabilir veri üretimi uygulandı ve doğrulandı.
 - [x] Aşama 8. `tests/test_correctness.py` içinde uç durumlar, karşı örnek ve 102 rastgele örnekte (`n ≤ 20`, iki veri türü) `brute_force` referanslı otomatik doğruluk testleri uygulandı; `unittest discover -v` 3.45 saniyede `OK` verdi.
+- [x] Aşama 9. `utils/metrics.py` ve `experiments/benchmark.py` uygulandı; iki veri türü, 16 `(n, W)` koşulu ve 5 tekrarla toplam 630 ölçüm `results/benchmark_results.csv` dosyasına kaydedildi. Kesin algoritmalar tüm satırlarda birebir eşleşti.
 
 ## Devam eden görevler
 
@@ -21,7 +22,7 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşamalar 9–10. Ölçümler, grafikler ve deneysel analiz.
+- [ ] Aşama 10. Grafikler, kuramsal oran tabloları ve deneysel analiz (`experiments/plot_results.py`).
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
 - [ ] Aşama 12. Kuramsal analiz, rapor ve sözlü anlatım.
 
@@ -39,4 +40,4 @@
 
 ## Bir sonraki adım
 
-Aşama 9'da `utils/metrics.py` (`measure_runtime`, `greedy_deviation_percent`) ve `experiments/benchmark.py` modüllerini yazıp tüm deney koşullarını CSV dosyasına kaydet.
+Aşama 10'da `experiments/plot_results.py` ile `results/benchmark_results.csv` verilerinden süre–`n` grafiklerini (`results/graphs/` altına) ve kuramsal fonksiyonlara (`2^n`, `nW`, `n log n`) oran tablolarını üret.

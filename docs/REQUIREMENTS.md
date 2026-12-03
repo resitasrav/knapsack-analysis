@@ -19,8 +19,8 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 - [x] İlişkisiz (uncorrelated) girdide ağırlığı 1–100, değeri 1–1000 aralığından bağımsız tamsayılar olarak üret.
 - [x] Güçlü ilişkili (strongly correlated) girdide ağırlığı 1–100 aralığından seç ve değeri `ağırlık + 10` olarak belirle.
-- [ ] Belirtilen nesne sayılarını `n = 100, 250, 500, 1000` ve kapasiteleri `W = 1000, 2500, 5000, 10000` kullan. Kaba kuvveti `n ≤ 25`, geri izlemeyi `n ≤ 50` ile sınırla.
-- [ ] Her uygun (yaklaşım, girdi türü, `n`) üçlüsü için en az 5 tekrar yap.
+- [x] Belirtilen nesne sayılarını `n = 100, 250, 500, 1000` ve kapasiteleri `W = 1000, 2500, 5000, 10000` kullan. Kaba kuvveti `n ≤ 25`, geri izlemeyi `n ≤ 50` ile sınırla.
+- [x] Her uygun (yaklaşım, girdi türü, `n`) üçlüsü için en az 5 tekrar yap.
 
 ### Otomatik doğruluk testleri (s. 1, §4)
 
@@ -29,7 +29,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 ### Deneysel analiz (s. 1, §2 ve §4)
 
-- [ ] Çalışma sürelerini ve açgözlü çözümün en iyi değerden yüzde sapmasını ölç.
+- [x] Çalışma sürelerini ve açgözlü çözümün en iyi değerden yüzde sapmasını ölç.
 - [ ] Her girdi türü için süre–`n` grafiği çiz ve girdi türlerine göre sonuçları karşılaştır.
 - [ ] Ölçülen sürelerin öngörülen fonksiyonlara (`2^n`, `nW`, `n log n`) oranlarını tablo halinde ver.
 - [ ] Kaba kuvvetin hangi `n` değerinden sonra kullanılamaz hale geldiğini ve açgözlü çözümün ne zaman tercih edilebileceğini tartış. Üstel ve sözde polinom davranışı somut girdilerle karşılaştır.
@@ -53,8 +53,8 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 - [x] Algoritmalar için ortak `Item` ve `Result` modellerini ve `solve(items, capacity)` arayüzünü tanımla.
 - [x] Geri izlemede kapasiteyi aşan dalları ve üst sınırla elenen dalları buda.
-- [ ] Her deney koşulunda en az 5 tekrar yap. Aynı koşul ve tekrar için algoritmalara aynı nesne listesini ver ve rastgelelik tohumunu kaydet.
-- [ ] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
+- [x] Her deney koşulunda en az 5 tekrar yap. Aynı koşul ve tekrar için algoritmalara aynı nesne listesini ver ve rastgelelik tohumunu kaydet.
+- [x] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
 - [x] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.
 - [ ] Kuramsal bölümde örtüşen alt problemleri (overlapping subproblems) işle.
 - [ ] Robotik uygulamasında seçenek olarak komponenti, ağırlık olarak fiyatı, değer olarak öğrencinin belirlediği fayda puanını ve kapasite olarak satın alma bütçesini kullan. Fiyatları gerçek kaynaklardan topla ve fayda puanı ölçütlerini kaydet.

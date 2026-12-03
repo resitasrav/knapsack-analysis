@@ -1,0 +1,1 @@
+"""Algoritmaların paylaştığı veri modelleri."""

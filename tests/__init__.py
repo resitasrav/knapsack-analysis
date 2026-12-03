@@ -1,0 +1,1 @@
+"""Otomatik doğruluk testlerinin paketi."""

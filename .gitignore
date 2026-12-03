@@ -1,0 +1,4 @@
+# Yerel Python ortamı ve derleme önbelleği
+.venv/
+__pycache__/
+*.pyc

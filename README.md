@@ -2,7 +2,7 @@
 
 Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Algoritma Analizi dersi için bireysel Python projesi. Kaba kuvvet, açgözlü seçim, budamalı geri izleme ve dinamik programlamanın iki sürümü aynı problem üzerinde karşılaştırılacak.
 
-**Güncel durum** · Aşamalar 1–6 tamamlandı: beş çözüm algoritmasının tamamı (`brute_force.py`, `greedy.py`, `backtracking.py`, `dp_top_down.py`, `dp_bottom_up.py`) uygulandı ve doğrulandı. Veri üretimi, otomatik doğruluk testleri, deneyler ve uygulama modülleri sırada.
+**Güncel durum** · Aşamalar 1–7 tamamlandı: beş çözüm algoritması ve tekrarlanabilir veri üreteci (`utils/data_generator.py`) uygulandı ve doğrulandı. Otomatik doğruluk testleri, performans deneyleri, uygulama ve rapor aşamaları sırada.
 
 ## Kurulum ve çalıştırma
 
@@ -56,4 +56,4 @@ Her çözücü `solve(items: list[Item], capacity: int) -> Result` arayüzünü 
 - [İlerleme kaydı](docs/PROGRESS.md) ve [kuramsal analiz taslağı](docs/THEORY.md)
 - [Yapay zekâ kullanım kaydı](docs/AI_USAGE.md) ve [rapor şablonu](docs/report.md)
 
-Sıradaki geliştirme adımı `utils/data_generator.py` içinde ilişkisiz ve güçlü ilişkili veri üretimini uygulamak, ardından `tests/test_correctness.py` ile en az 100 örnekte otomatik doğruluk testlerini çalıştırmaktır.
+Sıradaki geliştirme adımı `tests/test_correctness.py` içinde en az 100 örnekte otomatik doğruluk testlerini yazıp çalıştırmaktır.

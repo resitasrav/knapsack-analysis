@@ -17,8 +17,8 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 ### Girdiler ve deney parametreleri (s. 1, §3–4)
 
-- [ ] İlişkisiz (uncorrelated) girdide ağırlığı 1–100, değeri 1–1000 aralığından bağımsız tamsayılar olarak üret.
-- [ ] Güçlü ilişkili (strongly correlated) girdide ağırlığı 1–100 aralığından seç ve değeri `ağırlık + 10` olarak belirle.
+- [x] İlişkisiz (uncorrelated) girdide ağırlığı 1–100, değeri 1–1000 aralığından bağımsız tamsayılar olarak üret.
+- [x] Güçlü ilişkili (strongly correlated) girdide ağırlığı 1–100 aralığından seç ve değeri `ağırlık + 10` olarak belirle.
 - [ ] Belirtilen nesne sayılarını `n = 100, 250, 500, 1000` ve kapasiteleri `W = 1000, 2500, 5000, 10000` kullan. Kaba kuvveti `n ≤ 25`, geri izlemeyi `n ≤ 50` ile sınırla.
 - [ ] Her uygun (yaklaşım, girdi türü, `n`) üçlüsü için en az 5 tekrar yap.
 

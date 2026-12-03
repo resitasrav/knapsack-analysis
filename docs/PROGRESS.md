@@ -12,6 +12,7 @@
 - [x] Aşama 4. `algorithms/backtracking.py` içinde kapasite ve kesirli sırt çantası üst sınır budamalı geri izleme (`solve`) uygulandı; el örnekleri, uç durumlar ve 50 rastgele örnekte kaba kuvvetle birebir eşleştiği doğrulandı.
 - [x] Aşama 5. `algorithms/dp_top_down.py` içinde belleklemeli (memoization) dinamik programlama ve seçim geri çıkarımı uygulandı; 50 rastgele örnekte kaba kuvvetle tam eşleşme ve `n = 1000, W = 1000` özyineleme derinliği doğrulandı. Elle deneme için `deneme.py` ve `test_calistir.bat` eklendi.
 - [x] Aşama 6. `algorithms/dp_bottom_up.py` içinde tablolu (tabulation) dinamik programlama ve seçim geri çıkarımı uygulandı; 50 rastgele örnekte kaba kuvvetle ve `n = 1000, W = 1000` örneğinde Top-Down DP ile tam eşleşme doğrulandı. Beş algoritmanın tamamı tamamlandı.
+- [x] Aşama 7. `utils/data_generator.py` içinde yerel `random.Random(seed)` ile ilişkisiz (`uncorrelated`) ve güçlü ilişkili (`strongly_correlated`) tekrarlanabilir veri üretimi uygulandı ve doğrulandı.
 
 ## Devam eden görevler
 
@@ -19,7 +20,7 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşamalar 7–8. Veri üretimi ve otomatik doğruluk testleri.
+- [ ] Aşama 8. Otomatik doğruluk testleri (`tests/test_correctness.py`).
 - [ ] Aşamalar 9–10. Ölçümler, grafikler ve deneysel analiz.
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
 - [ ] Aşama 12. Kuramsal analiz, rapor ve sözlü anlatım.
@@ -38,4 +39,4 @@
 
 ## Bir sonraki adım
 
-Aşama 7'de `utils/data_generator.py` içinde ilişkisiz (uncorrelated) ve güçlü ilişkili (strongly correlated) tekrarlanabilir rastgele veri üretimini yaz.
+Aşama 8'de `tests/test_correctness.py` içinde `n ≤ 20` olan en az 100 rastgele örnekte kaba kuvveti referans alan `unittest` doğruluk testlerini yaz ve çalıştır.

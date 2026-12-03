@@ -8,6 +8,7 @@ Her kullanım için tarih, araç veya kaynak, amaç, kullanım biçimi ve öğre
 | 2026-12-04 | 2. Brute Force | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Kaba kuvvet yaklaşımını gözden geçirmek, öğrencinin yazdığı bit maskeleme kodunu `solve` arayüzüne uyarlamak ve el örnekleriyle doğrulamak | Öğrenci kodu yazdı ve doğrulama sonuçlarını inceledi |
 | 2026-12-04 | 3. Greedy | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Değer/ağırlık oranına göre açgözlü yaklaşımı ve karşı örneği incelemek, öğrencinin yazdığı kodu `solve` arayüzüne uyarlayıp doğrulamak | Öğrenci kodu yazdı ve kaba kuvvet karşılaştırmasını inceledi |
 | 2026-12-04 | 4. Backtracking | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Kapasite ve kesirli üst sınır budamasını incelemek, öğrencinin yazdığı geri izleme kodunu `solve` arayüzüne uyarlayıp kaba kuvvetle doğrulamak | Öğrenci kodu yazdı ve 50 rastgele örnekle doğrulama sonuçlarını inceledi |
+| 2026-12-04 | 5. Top-Down DP | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Belleklemeli DP, geri çıkarım ve özyineleme derinliği sınırını incelemek, öğrencinin yazdığı kodu `solve` arayüzüne uyarlayıp doğrulamak; elle deneme için `deneme.py` ve `test_calistir.bat` hazırlamak | Öğrenci kodu yazdı, doğrulama ve el testi düzenini inceledi |
 | | | Kavram öğrenme | | | |
 | | | Kod inceleme | | | |
 | | | Hata ayıklama | | | |

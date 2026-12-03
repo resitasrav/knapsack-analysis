@@ -24,8 +24,8 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 
 ### Otomatik doğruluk testleri (s. 1, §4)
 
-- [ ] Her biri `n ≤ 20` olan en az 100 rastgele örnekle otomatik test çalıştır.
-- [ ] Kaba kuvveti referans al ve geri izleme ile iki DP sürümünün en iyi değerlerini referans değerle karşılaştır.
+- [x] Her biri `n ≤ 20` olan en az 100 rastgele örnekle otomatik test çalıştır.
+- [x] Kaba kuvveti referans al ve geri izleme ile iki DP sürümünün en iyi değerlerini referans değerle karşılaştır.
 
 ### Deneysel analiz (s. 1, §2 ve §4)
 
@@ -55,7 +55,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 - [x] Geri izlemede kapasiteyi aşan dalları ve üst sınırla elenen dalları buda.
 - [ ] Her deney koşulunda en az 5 tekrar yap. Aynı koşul ve tekrar için algoritmalara aynı nesne listesini ver ve rastgelelik tohumunu kaydet.
 - [ ] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
-- [ ] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.
+- [x] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.
 - [ ] Kuramsal bölümde örtüşen alt problemleri (overlapping subproblems) işle.
 - [ ] Robotik uygulamasında seçenek olarak komponenti, ağırlık olarak fiyatı, değer olarak öğrencinin belirlediği fayda puanını ve kapasite olarak satın alma bütçesini kullan. Fiyatları gerçek kaynaklardan topla ve fayda puanı ölçütlerini kaydet.
 - [x] Python 3.11 veya üzerini, `unittest` şablonunu, Matplotlib bağımlılık bildirimini ve Git deposunu hazırla. Projede optimizasyon kütüphanesi kullanımından kaçın.

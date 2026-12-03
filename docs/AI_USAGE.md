@@ -11,6 +11,7 @@ Her kullanım için tarih, araç veya kaynak, amaç, kullanım biçimi ve öğre
 | 2026-12-04 | 5. Top-Down DP | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Belleklemeli DP, geri çıkarım ve özyineleme derinliği sınırını incelemek, öğrencinin yazdığı kodu `solve` arayüzüne uyarlayıp doğrulamak; elle deneme için `deneme.py` ve `test_calistir.bat` hazırlamak | Öğrenci kodu yazdı, doğrulama ve el testi düzenini inceledi |
 | 2026-12-04 | 6. Bottom-Up DP | Kavram öğrenme / Kod inceleme | Antigravity (Gemini) | Tablolu DP ve geri çıkarımı incelemek, öğrencinin yazdığı kodu `solve` arayüzüne uyarlayıp kaba kuvvet ve Top-Down DP ile doğrulamak | Öğrenci kodu yazdı ve doğrulama sonuçlarını inceledi |
 | 2026-12-04 | 7. Veri üretimi | Kod inceleme / Doğrulama | Antigravity (Gemini) | Öğrencinin yazdığı tekrarlanabilir veri üretecini aralık, dağılım ve tohum determinizmi açısından doğrulamak | Öğrenci kodu yazdı ve doğrulama sonuçlarını inceledi |
+| 2026-12-04 | 8. Otomatik doğruluk testleri | Kod inceleme / Doğrulama | Antigravity (Gemini) | 102 rastgele örnek ve uç durum testlerini içeren `unittest` dosyasını inceleyip çalıştırmak | Öğrenci testleri yazdı ve `unittest` sonuçlarını doğruladı |
 | | | Kavram öğrenme | | | |
 | | | Kod inceleme | | | |
 | | | Hata ayıklama | | | |

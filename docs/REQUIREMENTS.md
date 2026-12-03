@@ -9,7 +9,7 @@ Kaynak [Algoritma Analizi ödev yönergesi, Konu 2](../../AA_Proje_Konu2_Sirt_Ca
 - [ ] Tamsayı ağırlıklı ve değerli `n` nesne için tek bir `W` kapasiteli 0/1 sırt çantası problemini modelle. Her nesne için seçme veya seçmeme kararı ver.
 - [x] Kaba kuvvetle tüm alt kümeleri dene.
 - [x] Değer/ağırlık oranına göre açgözlü seçim yap.
-- [ ] Budamalı geri izlemeyi uygula ve kesirli sırt çantası çözümünü üst sınır olarak kullan.
+- [x] Budamalı geri izlemeyi uygula ve kesirli sırt çantası çözümünü üst sınır olarak kullan.
 - [ ] Dinamik programlamayı yukarıdan aşağı belleklemeli (memoization) ve aşağıdan yukarı tablolu (tabulation) olarak gerçekleştir.
 - [x] Tek bir uygulama dili seç. PDF'nin izin verdiği C, C++, Java ve Python arasından Python seçildi. PDF hazır optimizasyon kütüphanelerine yalnızca sonuç doğrulamada izin veriyor.
 
@@ -52,7 +52,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 ## Projede ayrıca uygulanacak ölçütler
 
 - [x] Algoritmalar için ortak `Item` ve `Result` modellerini ve `solve(items, capacity)` arayüzünü tanımla.
-- [ ] Geri izlemede kapasiteyi aşan dalları ve üst sınırla elenen dalları buda.
+- [x] Geri izlemede kapasiteyi aşan dalları ve üst sınırla elenen dalları buda.
 - [ ] Her deney koşulunda en az 5 tekrar yap. Aynı koşul ve tekrar için algoritmalara aynı nesne listesini ver ve rastgelelik tohumunu kaydet.
 - [ ] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
 - [ ] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.

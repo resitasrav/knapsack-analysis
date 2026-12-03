@@ -9,6 +9,7 @@
 - [x] Python dosyaları Python 3.11 sözdizimiyle denetlendi ve modüller içe aktarıldı. `unittest` tamamlanmamış doğruluk testi şablonunu keşfetti ve beklenen şekilde atladı.
 - [x] Aşama 2. `algorithms/brute_force.py` içinde bit maskeleme ile kaba kuvvet (`solve`) uygulandı; küçük el örnekleri, boş girdi ve sıfır kapasite ile doğrulandı.
 - [x] Aşama 3. `algorithms/greedy.py` içinde değer/ağırlık oranına göre açgözlü çözüm (`solve`) uygulandı; uç durumlar ve en iyi çözümden sapma gösteren karşı örnek (`90` vs `60`) kaba kuvvetle doğrulandı.
+- [x] Aşama 4. `algorithms/backtracking.py` içinde kapasite ve kesirli sırt çantası üst sınır budamalı geri izleme (`solve`) uygulandı; el örnekleri, uç durumlar ve 50 rastgele örnekte kaba kuvvetle birebir eşleştiği doğrulandı.
 
 ## Devam eden görevler
 
@@ -16,7 +17,7 @@
 
 ## Bekleyen görevler
 
-- [ ] Aşamalar 4–6. Kalan üç çözüm işlevinin (Backtracking, Top-Down DP, Bottom-Up DP) öğrenci tarafından uygulanması.
+- [ ] Aşamalar 5–6. Kalan iki çözüm işlevinin (Top-Down DP, Bottom-Up DP) öğrenci tarafından uygulanması.
 - [ ] Aşamalar 7–8. Veri üretimi ve otomatik doğruluk testleri.
 - [ ] Aşamalar 9–10. Ölçümler, grafikler ve deneysel analiz.
 - [ ] Aşama 11. Gerçek komponent verisi, fayda puanları ve çözüm karşılaştırması.
@@ -36,4 +37,4 @@
 
 ## Bir sonraki adım
 
-Aşama 4'te `algorithms/backtracking.py` içindeki `solve` işlevini yaz. Kapasite budamasını ve kesirli sırt çantası üst sınır budamasını ekle, küçük örneklerde en iyi değerin kaba kuvvetle eşleştiğini doğrula.
+Aşama 5'te `algorithms/dp_top_down.py` içindeki `solve` işlevini belleklemeli (memoization) dinamik programlama ve seçim geri çıkarımıyla yaz, küçük örneklerde kaba kuvvetle eşleştiğini doğrula.

@@ -2,7 +2,7 @@
 
 Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Algoritma Analizi dersi için bireysel Python projesi. Kaba kuvvet, açgözlü seçim, budamalı geri izleme ve dinamik programlamanın iki sürümü aynı problem üzerinde karşılaştırılacak.
 
-**Güncel durum** · Aşama 1 (altyapı), Aşama 2 (`brute_force.py`) ve Aşama 3 (`greedy.py`) tamamlandı ve doğrulandı. Kalan üç algoritma ve deney modülleri `NotImplementedError` ile işaretlenmiş başlangıç şablonlarıdır.
+**Güncel durum** · Aşamalar 1–4 (altyapı, `brute_force.py`, `greedy.py`, `backtracking.py`) tamamlandı ve doğrulandı. İki dinamik programlama çözücüsü ve deney modülleri `NotImplementedError` ile işaretlenmiş başlangıç şablonlarıdır.
 
 ## Kurulum ve çalıştırma
 
@@ -56,4 +56,4 @@ Her çözücü `solve(items: list[Item], capacity: int) -> Result` arayüzünü 
 - [İlerleme kaydı](docs/PROGRESS.md) ve [kuramsal analiz taslağı](docs/THEORY.md)
 - [Yapay zekâ kullanım kaydı](docs/AI_USAGE.md) ve [rapor şablonu](docs/report.md)
 
-Sıradaki geliştirme adımı `algorithms/backtracking.py` içindeki `solve` işlevini kapasite ve kesirli üst sınır budamalarıyla yazıp kaba kuvvetle doğrulamaktır.
+Sıradaki geliştirme adımı `algorithms/dp_top_down.py` içindeki belleklemeli (memoization) dinamik programlama çözümünü yazıp kaba kuvvetle doğrulamaktır.

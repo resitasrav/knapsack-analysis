@@ -17,14 +17,15 @@
 - [x] Aşama 9. `utils/metrics.py` ve `experiments/benchmark.py` uygulandı; iki veri türü, 16 `(n, W)` koşulu ve 5 tekrarla toplam 630 ölçüm `results/benchmark_results.csv` dosyasına kaydedildi. Kesin algoritmalar tüm satırlarda birebir eşleşti.
 - [x] Aşama 10. `experiments/plot_results.py` tamamlandı; `results/graphs/` altına 4 yüksek çözünürlüklü PNG grafiği (`runtime_vs_n_uncorrelated.png`, `runtime_vs_n_strongly_correlated.png`, `pseudo_polynomial_n250.png`, `greedy_deviation.png`) ve `results/ratio_tables.md` kuramsal oran tabloları üretildi.
 - [x] Aşama 11. `application/components.csv` (50 gerçek robotik komponent, fiyat, fayda puanı, kaynak URL ve tarih) ve projenin doğrulanmış `greedy`/`dp_bottom_up` çözücülerini kullanan `application/budget_selection.py` tamamlandı; `127.218 TL` (`3453` vs `3478`, `+25` fayda, `%0.72` sapma) ve `25.000 TL` (`2084` vs `2116`, `+32` fayda, `%1.51` sapma) bütçelerinde doğrulandı.
+- [x] Aşama 12A–12B. Kuramsal analiz (`docs/THEORY.md`) ve tam ödev raporu (`docs/report.md` — tüm kuram, 102 doğruluk testi, 630 ölçüm, 4 grafik, oran tabloları, 50 ürünlü robotik uygulaması, tartışma, kaynakça ve yapay zekâ beyanı) tamamlandı.
 
 ## Devam eden görevler
 
-- Bu kayıtta aktif geliştirme görevi yok.
+- [ ] Aşama 12C. Rapor kapak sayfasındaki öğrenci no / öğretim elemanı / teslim tarihi alanlarını doldurmak ve sözlü anlatım provası yapmak.
 
 ## Bekleyen görevler
 
-- [ ] Aşama 12. Kuramsal analiz, rapor ve sözlü anlatım.
+- Tüm teknik geliştirme, deney, uygulama ve rapor yazım aşamaları tamamlandı.
 
 ## Alınan teknik kararlar
 
@@ -40,4 +41,4 @@
 
 ## Bir sonraki adım
 
-Aşama 12'de `docs/THEORY.md` ve `docs/report.md` dosyalarını kuramsal analiz, deneysel bulgular, gerçek uygulama sonuçları ve kaynakça ile tamamla; ardından sözlü anlatıma hazırlan.
+`docs/report.md` kapak sayfasındaki 3 bilgi alanını (öğrenci no, öğretim elemanı, teslim tarihi) doldur, raporu gözden geçir ve sözlü anlatım (savunma) provasına hazırlan.

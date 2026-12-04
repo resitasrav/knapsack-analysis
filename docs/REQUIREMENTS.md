@@ -32,21 +32,21 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 - [x] Çalışma sürelerini ve açgözlü çözümün en iyi değerden yüzde sapmasını ölç.
 - [x] Her girdi türü için süre–`n` grafiği çiz ve girdi türlerine göre sonuçları karşılaştır.
 - [x] Ölçülen sürelerin öngörülen fonksiyonlara (`2^n`, `nW`, `n log n`) oranlarını tablo halinde ver.
-- [ ] Kaba kuvvetin hangi `n` değerinden sonra kullanılamaz hale geldiğini ve açgözlü çözümün ne zaman tercih edilebileceğini tartış. Üstel ve sözde polinom davranışı somut girdilerle karşılaştır.
+- [x] Kaba kuvvetin hangi `n` değerinden sonra kullanılamaz hale geldiğini ve açgözlü çözümün ne zaman tercih edilebileceğini tartış. Üstel ve sözde polinom davranışı somut girdilerle karşılaştır.
 
 ### Kuramsal analiz (s. 1, §2 ve §4)
 
-- [ ] Dört yaklaşım için sözde kod, zaman karmaşıklığı, ek bellek gereksinimi ve en iyi çözüm garantisini gerekçeleriyle ver.
-- [ ] DP alt problemini ve yineleme bağıntısını yaz. En iyi alt yapı (optimal substructure) özelliğini gerekçelendir.
-- [ ] DP'nin zaman ve bellek karmaşıklığı için `Θ(nW)` ifadesini gerekçelendir. Bunun girdi boyutuna göre neden polinom sayılmadığını açıkla.
-- [ ] Açgözlü seçimin en iyi çözümü kaçırdığı bir karşı örneği kendi cümlelerinle açıkla.
-- [ ] Aynı seçim kuralının kesirli sırt çantasında neden en iyi sonucu verdiğini ve geri izlemede üst sınır olarak nasıl kullanıldığını açıkla.
+- [x] Dört yaklaşım için sözde kod, zaman karmaşıklığı, ek bellek gereksinimi ve en iyi çözüm garantisini gerekçeleriyle ver.
+- [x] DP alt problemini ve yineleme bağıntısını yaz. En iyi alt yapı (optimal substructure) özelliğini gerekçelendir.
+- [x] DP'nin zaman ve bellek karmaşıklığı için `Θ(nW)` ifadesini gerekçelendir. Bunun girdi boyutuna göre neden polinom sayılmadığını açıkla.
+- [x] Açgözlü seçimin en iyi çözümü kaçırdığı bir karşı örneği kendi cümlelerinle açıkla.
+- [x] Aynı seçim kuralının kesirli sırt çantasında neden en iyi sonucu verdiğini ve geri izlemede üst sınır olarak nasıl kullanıldığını açıkla.
 
 ### Gerçek uygulama, rapor ve teslim (s. 1, §3 ve s. 2, §5–8)
 
 - [x] En az 30 gerçek seçenek içeren bir seçim problemi modelle ve en iyi çözümle açgözlü çözümü karşılaştır.
-- [ ] Teslim için ödev raporunu ve yazılımı/kodu hazırla. Rapor; kapak sayfası, içindekiler, giriş, yöntem, bulgular, sonuç ve kaynakça bölümlerini içersin.
-- [ ] Çalışmayı bireysel ve özgün hazırla. Yararlanılan kaynakları ve yapay zekânın kaynağını ve kullanım biçimini belirt. Algoritma kodlarını, analizleri ve yorumları öğrenci olarak hazırla.
+- [x] Teslim için ödev raporunu ve yazılımı/kodu hazırla. Rapor; kapak sayfası, içindekiler, giriş, yöntem, bulgular, sonuç ve kaynakça bölümlerini içersin.
+- [x] Çalışmayı bireysel ve özgün hazırla. Yararlanılan kaynakları ve yapay zekânın kaynağını ve kullanım biçimini belirt. Algoritma kodlarını, analizleri ve yorumları öğrenci olarak hazırla.
 - [ ] Değerlendirmedeki sözlü anlatıma hazırlan. Ağırlıklar kuramsal analiz %15, gerçekleme ve otomatik testler %15, deneysel çalışma ve yorum %15, uygulama %15, rapor ve sözlü anlatım %40.
 
 ## Projede ayrıca uygulanacak ölçütler
@@ -56,7 +56,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 - [x] Her deney koşulunda en az 5 tekrar yap. Aynı koşul ve tekrar için algoritmalara aynı nesne listesini ver ve rastgelelik tohumunu kaydet.
 - [x] Çalışma süresini algoritma dışında `time.perf_counter()` veya `time.perf_counter_ns()` ile ölç. Ölçümleri, en iyi değeri, açgözlü değeri ve yüzde sapmayı CSV'de sakla.
 - [x] Testlerde seçimin kapasiteyi aşmadığını ve her nesnenin en fazla bir kez seçildiğini doğrula. Açgözlü seçimi geçerlilik açısından test et.
-- [ ] Kuramsal bölümde örtüşen alt problemleri (overlapping subproblems) işle.
+- [x] Kuramsal bölümde örtüşen alt problemleri (overlapping subproblems) işle.
 - [x] Robotik uygulamasında seçenek olarak komponenti, ağırlık olarak fiyatı, değer olarak öğrencinin belirlediği fayda puanını ve kapasite olarak satın alma bütçesini kullan. Fiyatları gerçek kaynaklardan topla ve fayda puanı ölçütlerini kaydet.
 - [x] Python 3.11 veya üzerini, `unittest` şablonunu, Matplotlib bağımlılık bildirimini ve Git deposunu hazırla. Projede optimizasyon kütüphanesi kullanımından kaçın.
 

@@ -2,7 +2,7 @@
 
 Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Algoritma Analizi dersi için bireysel Python projesi. Kaba kuvvet, açgözlü seçim, budamalı geri izleme ve dinamik programlamanın iki sürümü aynı problem üzerinde karşılaştırılacak.
 
-**Güncel durum** · Tüm kod, testler, deneyler, grafikler, 50 ürünlü robotik uygulaması, kuramsal analiz (`docs/THEORY.md`) ve final raporu (`docs/report.md`) hazır. Sadece kapak sayfasındaki 3 kişisel alanı doldurmak ve sözlü sunum provası yapmak kaldı.
+**Güncel durum** · Tüm kod, testler, deneyler, grafikler, 50 ürünlü robotik uygulaması, kuramsal analiz (`docs/THEORY.md`) ve final raporu (`docs/report.md`) tamamlandı. Sadece sözlü sunum provası kaldı.
 
 ## Kurulum ve çalıştırma
 
@@ -56,4 +56,4 @@ Her çözücü `solve(items: list[Item], capacity: int) -> Result` arayüzünü 
 - [İlerleme kaydı](docs/PROGRESS.md) ve [kuramsal analiz taslağı](docs/THEORY.md)
 - [Yapay zekâ kullanım kaydı](docs/AI_USAGE.md) ve [rapor şablonu](docs/report.md)
 
-Son adım olarak `docs/report.md` kapak sayfasındaki kişisel bilgileri doldurup sözlü anlatım provasına hazırlanabilirsin.
+Son adım olarak `docs/report.md` üzerinden sözlü anlatım provasına hazırlanabilirsin.

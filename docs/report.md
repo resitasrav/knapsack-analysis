@@ -9,9 +9,9 @@
 | Alan | Bilgi |
 |---|---|
 | Öğrenci adı ve soyadı | Reşit Asrav |
-| Öğrenci numarası | *(Öğrenci numaranı buraya yaz)* |
-| Öğretim elemanı | *(Öğretim elemanı adını buraya yaz)* |
-| Teslim tarihi | *(Teslim tarihini buraya yaz)* |
+| Öğrenci numarası | 23360859080 |
+| Öğretim elemanı | Dr. Öğr. Gör. Seçkin Yılmaz |
+| Teslim tarihi | 4 Aralık 2026 |
 | Proje deposu | https://github.com/resitasrav/knapsack-analysis |
 
 ---

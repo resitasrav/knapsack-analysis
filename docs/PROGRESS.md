@@ -21,7 +21,7 @@
 
 ## Devam eden görevler
 
-- [ ] Aşama 12C. Rapor kapak sayfasındaki öğrenci no / öğretim elemanı / teslim tarihi alanlarını doldurmak ve sözlü anlatım provası yapmak.
+- [ ] Aşama 12C. Raporu son kez gözden geçirmek ve sözlü anlatım provası yapmak.
 
 ## Bekleyen görevler
 
@@ -41,4 +41,4 @@
 
 ## Bir sonraki adım
 
-`docs/report.md` kapak sayfasındaki 3 bilgi alanını (öğrenci no, öğretim elemanı, teslim tarihi) doldur, raporu gözden geçir ve sözlü anlatım (savunma) provasına hazırlan.
+`docs/report.md` dosyasını son kez gözden geçir, teslim biçimine (Markdown/PDF) karar ver ve sözlü anlatım (savunma) provasına hazırlan.

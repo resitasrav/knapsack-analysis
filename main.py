@@ -7,6 +7,7 @@ def main() -> None:
     print("Durum: Beş algoritma, testler, deneyler, grafikler ve robotik uygulama hazır.")
     print()
     print("Çalıştırma komutları (knapsack-analysis dizininden):")
+    print("  - Canlı sunum menüsü         : .\\canli_demo.bat  (veya python canli_demo.py)")
     print("  - Otomatik doğruluk testleri : python -m unittest discover -v")
     print("  - El örnekleri karşılaştırma : python deneme.py")
     print("  - Performans deneyleri (CSV) : python -m experiments.benchmark")

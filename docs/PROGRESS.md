@@ -17,11 +17,12 @@
 - [x] Aşama 9. `utils/metrics.py` ve `experiments/benchmark.py` uygulandı; iki veri türü, 16 `(n, W)` koşulu ve 5 tekrarla toplam 630 ölçüm `results/benchmark_results.csv` dosyasına kaydedildi. Kesin algoritmalar tüm satırlarda birebir eşleşti.
 - [x] Aşama 10. `experiments/plot_results.py` tamamlandı; `results/graphs/` altına 4 yüksek çözünürlüklü PNG grafiği (`runtime_vs_n_uncorrelated.png`, `runtime_vs_n_strongly_correlated.png`, `pseudo_polynomial_n250.png`, `greedy_deviation.png`) ve `results/ratio_tables.md` kuramsal oran tabloları üretildi.
 - [x] Aşama 11. `application/components.csv` (50 gerçek robotik komponent, fiyat, fayda puanı, kaynak URL ve tarih) ve projenin doğrulanmış `greedy`/`dp_bottom_up` çözücülerini kullanan `application/budget_selection.py` tamamlandı; `127.218 TL` (`3453` vs `3478`, `+25` fayda, `%0.72` sapma) ve `25.000 TL` (`2084` vs `2116`, `+32` fayda, `%1.51` sapma) bütçelerinde doğrulandı.
-- [x] Aşama 12A–12B. Kuramsal analiz (`docs/THEORY.md`) ve tam ödev raporu (`docs/report.md` — tüm kuram, 102 doğruluk testi, 630 ölçüm, 4 grafik, oran tabloları, 50 ürünlü robotik uygulaması, tartışma, kaynakça ve yapay zekâ beyanı) tamamlandı.
+- [x] Aşama 12A–12B. Kuramsal analiz (`docs/THEORY.md`) ve tam ödev raporu (`docs/report.md` — tüm kuram, 5 sözde kod, 102 doğruluk testi, 630 ölçüm, 4 grafik, iki veri türü oran tabloları, 50 ürünlü robotik uygulaması, tartışma, kaynakça ve yapay zekâ beyanı) tamamlandı.
+- [x] Aşama 12C. Baskıya hazır 14 sayfalık PDF raporu (`teslim/23360859080_Resit_Asrav_Rapor.pdf`), temiz kod paketi (`teslim/23360859080_Resit_Asrav_Kod.zip`), etkileşimli canlı sunum aracı (`canli_demo.py`, `canli_demo.bat`) ve canlı gösterim rehberi (`teslim/CANLI_SUNUM_REHBERI.md`) hazırlandı.
 
 ## Devam eden görevler
 
-- [ ] Aşama 12C. Raporu son kez gözden geçirmek ve sözlü anlatım provası yapmak.
+- Tüm aşamalar (1–12) tamamlandı; teslim ve bilgisayar başında canlı gösterime hazır.
 
 ## Bekleyen görevler
 
@@ -41,4 +42,4 @@
 
 ## Bir sonraki adım
 
-`docs/report.md` dosyasını son kez gözden geçir, teslim biçimine (Markdown/PDF) karar ver ve sözlü anlatım (savunma) provasına hazırlan.
+`teslim/` klasöründeki PDF raporu ve kod ZIP paketini teslim et; sınıfta bilgisayar başında `canli_demo.bat` ile canlı gösterim yap.

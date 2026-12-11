@@ -47,7 +47,7 @@ PDF'nin kapsam dışında bıraktığı konular çoklu çanta, sınırsız sırt
 - [x] En az 30 gerçek seçenek içeren bir seçim problemi modelle ve en iyi çözümle açgözlü çözümü karşılaştır.
 - [x] Teslim için ödev raporunu ve yazılımı/kodu hazırla. Rapor; kapak sayfası, içindekiler, giriş, yöntem, bulgular, sonuç ve kaynakça bölümlerini içersin.
 - [x] Çalışmayı bireysel ve özgün hazırla. Yararlanılan kaynakları ve yapay zekânın kaynağını ve kullanım biçimini belirt. Algoritma kodlarını, analizleri ve yorumları öğrenci olarak hazırla.
-- [ ] Değerlendirmedeki sözlü anlatıma hazırlan. Ağırlıklar kuramsal analiz %15, gerçekleme ve otomatik testler %15, deneysel çalışma ve yorum %15, uygulama %15, rapor ve sözlü anlatım %40.
+- [x] Değerlendirmedeki sözlü anlatıma hazırlan. Ağırlıklar kuramsal analiz %15, gerçekleme ve otomatik testler %15, deneysel çalışma ve yorum %15, uygulama %15, rapor ve sözlü anlatım %40.
 
 ## Projede ayrıca uygulanacak ölçütler
 

@@ -11,7 +11,7 @@
 | Öğrenci adı ve soyadı | Reşit Asrav |
 | Öğrenci numarası | 23360859080 |
 | Öğretim elemanı | Dr. Öğr. Gör. Seçkin Yılmaz |
-| Teslim tarihi | 4 Aralık 2026 |
+| Teslim tarihi | 12 Aralık 2026 |
 | Proje deposu | https://github.com/resitasrav/knapsack-analysis |
 
 ---
@@ -68,6 +68,116 @@ Dört yaklaşımın ayrıntılı sözde kodları, biçimsel gerekçeleri ve ispa
 | Budamalı Geri İzleme (`backtracking`) | En kötü $O(n \cdot 2^n)$ | $O(n)$ | Var |
 | DP Top-Down (`dp_top_down`) | $O(nW)$ | $O(nW)$ | Var |
 | DP Bottom-Up (`dp_bottom_up`) | $\Theta(nW)$ | $\Theta(nW)$ | Var |
+
+#### Dört Yaklaşımın (Beş Gerçeklemenin) Sözde Kodları
+
+**1. Kaba Kuvvet (Bit Maskeleme):**
+```text
+ALGORİTMA KabaKuvvet(items, n, W)
+    en_iyi_deger ← 0, en_iyi_agirlik ← 0, en_iyi_secim ← []
+    İÇİN maske ← 0 .. (2^n - 1):
+        anlik_agirlik ← 0, anlik_deger ← 0, anlik_secim ← []
+        İÇİN i ← 0 .. (n - 1):
+            EĞER (maske & (1 << i)) ≠ 0 İSE:
+                anlik_agirlik ← anlik_agirlik + items[i].weight
+                anlik_deger ← anlik_deger + items[i].value
+                anlik_secim.ekle(items[i])
+        EĞER anlik_agirlik ≤ W VE anlik_deger > en_iyi_deger İSE:
+            en_iyi_deger ← anlik_deger, en_iyi_agirlik ← anlik_agirlik, en_iyi_secim ← anlik_secim
+    DÖNDÜR (en_iyi_agirlik, en_iyi_deger, en_iyi_secim)
+```
+
+**2. Açgözlü Seçim (Greedy):**
+```text
+ALGORİTMA Acgozlu(items, n, W)
+    sirali ← items listesini (v_i / w_i) oranına göre azalan sırala
+    toplam_agirlik ← 0, toplam_deger ← 0, secim ← []
+    İÇİN her nesne ∈ sirali:
+        EĞER toplam_agirlik + nesne.weight ≤ W İSE:
+            toplam_agirlik ← toplam_agirlik + nesne.weight
+            toplam_deger ← toplam_deger + nesne.value
+            secim.ekle(nesne)
+    DÖNDÜR (toplam_agirlik, toplam_deger, secim)
+```
+
+**3. Budamalı Geri İzleme (Kapasite + Kesirli Üst Sınır):**
+```text
+ALGORİTMA UstSinir(sirali, n, W, index, anlik_agirlik, anlik_deger)
+    toplam ← anlik_deger, kalan ← W - anlik_agirlik
+    İÇİN i ← index .. (n - 1):
+        EĞER sirali[i].weight ≤ kalan İSE:
+            toplam ← toplam + sirali[i].value
+            kalan ← kalan - sirali[i].weight
+        DEĞİLSE:
+            toplam ← toplam + (kalan * sirali[i].value) / sirali[i].weight
+            KIR
+    DÖNDÜR toplam
+
+ALGORİTMA BudamaliGeriIzleme(items, n, W)
+    sirali ← items listesini (v_i / w_i) oranına göre azalan sırala
+    en_iyi_deger ← 0, en_iyi_agirlik ← 0, en_iyi_secim ← [], anlik_secim ← []
+    YORDAM GeriIzle(index, anlik_agirlik, anlik_deger)
+        EĞER anlik_deger > en_iyi_deger İSE:
+            en_iyi_deger ← anlik_deger
+            en_iyi_agirlik ← anlik_agirlik
+            en_iyi_secim ← KOPYA(anlik_secim)
+        EĞER index = n İSE DÖN
+        EĞER UstSinir(sirali, n, W, index, anlik_agirlik, anlik_deger) ≤ en_iyi_deger İSE DÖN
+        nesne ← sirali[index]
+        EĞER anlik_agirlik + nesne.weight ≤ W İSE:        // Kapasite budaması
+            anlik_secim.ekle(nesne)
+            GeriIzle(index + 1, anlik_agirlik + nesne.weight, anlik_deger + nesne.value)
+            anlik_secim.cikar()
+        GeriIzle(index + 1, anlik_agirlik, anlik_deger)
+    GeriIzle(0, 0, 0)
+    DÖNDÜR (en_iyi_agirlik, en_iyi_deger, en_iyi_secim)
+```
+
+**4a. Dinamik Programlama — Yukarıdan Aşağı (Top-Down Memoization):**
+```text
+ALGORİTMA DP_TopDown(items, n, W)
+    memo ← boş sözlük
+    FONKSİYON f(i, kalan)
+        EĞER i = n VEYA kalan = 0 İSE DÖNDÜR 0
+        EĞER (i, kalan) ∈ memo İSE DÖNDÜR memo[(i, kalan)]
+        alma ← f(i + 1, kalan)
+        EĞER items[i].weight ≤ kalan İSE:
+            sonuc ← max(alma, items[i].value + f(i + 1, kalan - items[i].weight))
+        DEĞİLSE:
+            sonuc ← alma
+        memo[(i, kalan)] ← sonuc
+        DÖNDÜR sonuc
+    en_iyi_deger ← f(0, W)
+    kalan ← W, toplam_agirlik ← 0, secim ← []
+    İÇİN i ← 0 .. (n - 1):
+        EĞER kalan = 0 İSE KIR
+        EĞER f(i, kalan) ≠ f(i + 1, kalan) İSE:
+            secim.ekle(items[i])
+            toplam_agirlik ← toplam_agirlik + items[i].weight
+            kalan ← kalan - items[i].weight
+    DÖNDÜR (toplam_agirlik, en_iyi_deger, secim)
+```
+
+**4b. Dinamik Programlama — Aşağıdan Yukarı (Bottom-Up Tabulation):**
+```text
+ALGORİTMA DP_BottomUp(items, n, W)
+    dp ← (n + 1) × (W + 1) boyutlu sıfır tablosu
+    İÇİN i ← 1 .. n:
+        nesne ← items[i - 1]
+        İÇİN w ← 1 .. W:
+            EĞER nesne.weight ≤ w İSE:
+                dp[i][w] ← max(dp[i - 1][w], nesne.value + dp[i - 1][w - nesne.weight])
+            DEĞİLSE:
+                dp[i][w] ← dp[i - 1][w]
+    w ← W, toplam_agirlik ← 0, secim ← []
+    İÇİN i ← n'den 1'e geriye:
+        EĞER dp[i][w] ≠ dp[i - 1][w] İSE:
+            secim.ekle(items[i - 1])
+            toplam_agirlik ← toplam_agirlik + items[i - 1].weight
+            w ← w - items[i - 1].weight
+    secim.ters_cevir()
+    DÖNDÜR (toplam_agirlik, dp[n][W], secim)
+```
 
 ---
 
@@ -154,26 +264,42 @@ Nesne sayısı $n = 250$ sabit tutulup kapasite $W$, $1000$'den $10000$'e ($10\t
 
 #### Kuramsal Fonksiyonlara Oran Tabloları (Özet)
 
-Tam 630 ölçümlük oran tabloları [ratio_tables.md](../results/ratio_tables.md) dosyasındadır. Aşağıda `uncorrelated` veri türü için her yaklaşımın kuramsal fonksiyona oranı özetlenmiştir (5 tekrar ortalaması):
+Tam 630 ölçümlük oran tabloları [ratio_tables.md](../results/ratio_tables.md) dosyasındadır. Aşağıda hem **İlişkisiz (`uncorrelated`)** hem **Güçlü İlişkili (`strongly_correlated`)** veri türleri için temel boyutlardaki oranlar özetlenmiştir (5 tekrar ortalaması):
 
-| Algoritma | Kuramsal $f(n,W)$ | `(n, W)` | Ort. Süre (ms) | $f(n,W)$ | Süre (ns) / $f(n,W)$ |
-|---|---|---|---:|---:|---:|
-| **Brute Force** | $2^n$ | `(10, 500)` | 0.9395 | 1,024 | 917.52 |
-| **Brute Force** | $2^n$ | `(16, 500)` | 86.5507 | 65,536 | 1,320.66 |
-| **Brute Force** | $2^n$ | `(20, 500)` | 2,090.7321 | 1,048,576 | 1,993.88 |
-| **Brute Force** | $2^n$ | `(22, 500)` | 8,278.0424 | 4,194,304 | 1,973.64 |
-| **Greedy** | $n \log_2 n$ | `(100, 1000)` | 0.0873 | 664.4 | 131.43 |
-| **Greedy** | $n \log_2 n$ | `(250, 2500)` | 0.0967 | 1,991.4 | 48.57 |
-| **Greedy** | $n \log_2 n$ | `(500, 5000)` | 0.1679 | 4,482.9 | 37.45 |
-| **Greedy** | $n \log_2 n$ | `(1000, 10000)` | 0.9016 | 9,965.8 | 90.47 |
-| **DP Bottom-Up** | $nW$ | `(100, 1000)` | 14.4094 | 100,000 | 144.09 |
-| **DP Bottom-Up** | $nW$ | `(250, 2500)` | 117.7091 | 625,000 | 188.33 |
-| **DP Bottom-Up** | $nW$ | `(500, 5000)` | 446.9037 | 2,500,000 | 178.76 |
-| **DP Bottom-Up** | $nW$ | `(1000, 10000)` | 1,781.0670 | 10,000,000 | 178.11 |
-| **DP Top-Down** | $nW$ | `(100, 1000)` | 62.6010 | 100,000 | 626.01 |
-| **DP Top-Down** | $nW$ | `(250, 2500)` | 600.8843 | 625,000 | 961.41 |
-| **DP Top-Down** | $nW$ | `(500, 5000)` | 3,027.7104 | 2,500,000 | 1,211.08 |
-| **DP Top-Down** | $nW$ | `(1000, 10000)` | 14,382.5369 | 10,000,000 | 1,438.25 |
+| Veri Türü | Algoritma | Kuramsal $f(n,W)$ | `(n, W)` | Ort. Süre (ms) | $f(n,W)$ | Süre (ns) / $f(n,W)$ |
+|---|---|---|---|---:|---:|---:|
+| `uncorrelated` | **Brute Force** | $2^n$ | `(10, 500)` | 0.9395 | 1,024 | 917.52 |
+| `uncorrelated` | **Brute Force** | $2^n$ | `(16, 500)` | 86.5507 | 65,536 | 1,320.66 |
+| `uncorrelated` | **Brute Force** | $2^n$ | `(20, 500)` | 2,090.7321 | 1,048,576 | 1,993.88 |
+| `uncorrelated` | **Brute Force** | $2^n$ | `(22, 500)` | 8,278.0424 | 4,194,304 | 1,973.64 |
+| `uncorrelated` | **Greedy** | $n \log_2 n$ | `(100, 1000)` | 0.0873 | 664.4 | 131.43 |
+| `uncorrelated` | **Greedy** | $n \log_2 n$ | `(250, 2500)` | 0.0967 | 1,991.4 | 48.57 |
+| `uncorrelated` | **Greedy** | $n \log_2 n$ | `(500, 5000)` | 0.1679 | 4,482.9 | 37.45 |
+| `uncorrelated` | **Greedy** | $n \log_2 n$ | `(1000, 10000)` | 0.9016 | 9,965.8 | 90.47 |
+| `uncorrelated` | **DP Bottom-Up** | $nW$ | `(100, 1000)` | 14.4094 | 100,000 | 144.09 |
+| `uncorrelated` | **DP Bottom-Up** | $nW$ | `(250, 2500)` | 117.7091 | 625,000 | 188.33 |
+| `uncorrelated` | **DP Bottom-Up** | $nW$ | `(500, 5000)` | 446.9037 | 2,500,000 | 178.76 |
+| `uncorrelated` | **DP Bottom-Up** | $nW$ | `(1000, 10000)` | 1,781.0670 | 10,000,000 | 178.11 |
+| `uncorrelated` | **DP Top-Down** | $nW$ | `(100, 1000)` | 62.6010 | 100,000 | 626.01 |
+| `uncorrelated` | **DP Top-Down** | $nW$ | `(250, 2500)` | 600.8843 | 625,000 | 961.41 |
+| `uncorrelated` | **DP Top-Down** | $nW$ | `(500, 5000)` | 3,027.7104 | 2,500,000 | 1,211.08 |
+| `uncorrelated` | **DP Top-Down** | $nW$ | `(1000, 10000)` | 14,382.5369 | 10,000,000 | 1,438.25 |
+| `strongly_correlated` | **Brute Force** | $2^n$ | `(10, 500)` | 0.7460 | 1,024 | 728.55 |
+| `strongly_correlated` | **Brute Force** | $2^n$ | `(16, 500)` | 79.1900 | 65,536 | 1,208.34 |
+| `strongly_correlated` | **Brute Force** | $2^n$ | `(20, 500)` | 1,737.5557 | 1,048,576 | 1,657.06 |
+| `strongly_correlated` | **Brute Force** | $2^n$ | `(22, 500)` | 11,621.5654 | 4,194,304 | 2,770.80 |
+| `strongly_correlated` | **Greedy** | $n \log_2 n$ | `(100, 1000)` | 0.0609 | 664.4 | 91.72 |
+| `strongly_correlated` | **Greedy** | $n \log_2 n$ | `(250, 2500)` | 0.1995 | 1,991.4 | 100.20 |
+| `strongly_correlated` | **Greedy** | $n \log_2 n$ | `(500, 5000)` | 0.5156 | 4,482.9 | 115.02 |
+| `strongly_correlated` | **Greedy** | $n \log_2 n$ | `(1000, 10000)` | 0.4288 | 9,965.8 | 43.02 |
+| `strongly_correlated` | **DP Bottom-Up** | $nW$ | `(100, 1000)` | 37.6743 | 100,000 | 376.74 |
+| `strongly_correlated` | **DP Bottom-Up** | $nW$ | `(250, 2500)` | 241.7509 | 625,000 | 386.80 |
+| `strongly_correlated` | **DP Bottom-Up** | $nW$ | `(500, 5000)` | 1,193.8961 | 2,500,000 | 477.56 |
+| `strongly_correlated` | **DP Bottom-Up** | $nW$ | `(1000, 10000)` | 2,425.4540 | 10,000,000 | 242.55 |
+| `strongly_correlated` | **DP Top-Down** | $nW$ | `(100, 1000)` | 122.4623 | 100,000 | 1,224.62 |
+| `strongly_correlated` | **DP Top-Down** | $nW$ | `(250, 2500)` | 1,296.2226 | 625,000 | 2,073.96 |
+| `strongly_correlated` | **DP Top-Down** | $nW$ | `(500, 5000)` | 6,386.0007 | 2,500,000 | 2,554.40 |
+| `strongly_correlated` | **DP Top-Down** | $nW$ | `(1000, 10000)` | 19,124.3628 | 10,000,000 | 1,912.44 |
 
 **Tablo yorumu:**
 - **DP Bottom-Up** için $nW$ çarpımı `100.000`'den `10.000.000`'a (**100 kat**) büyüdüğü halde `Süre (ns) / (nW)` oranı **144–188 ns** dar bandında sabit kalmıştır — bu, $\Theta(nW)$ kuramsal karmaşıklığının güçlü bir deneysel doğrulamasıdır.
@@ -226,6 +352,6 @@ Tam 630 ölçümlük oran tabloları [ratio_tables.md](../results/ratio_tables.m
 ### Yapay Zekâ Kullanım Beyanı
 Bu çalışmada yapay zekâ araçları, ayrıntılı günlüğü [AI_USAGE.md](AI_USAGE.md) dosyasında tutulduğu üzere yalnızca altyapı oluşturma, kavram öğrenme, kod inceleme, doğrulama ve rapor taslağı düzenleme desteği amacıyla kullanılmıştır:
 - **OpenAI Codex (2026-11-27):** Ödev yönergesinin incelenmesi, proje dizin yapısının, ortak `Item`/`Result` modellerinin ve boş modül şablonlarının oluşturulması.
-- **Antigravity / Gemini (2026-12-04):** Beş algoritma ve veri/deney modüllerinin öğrenci tarafından anlaşılıp uygulanması sürecinde kavram rehberliği, kod inceleme, doğrulama testlerinin çalıştırılması, `plot_results.py` yardımcı betiğinin tamamlanması, `budget_selection.py`'nin proje çözücülerine entegre edilmesi ve kuramsal/rapor taslaklarının derlenmesi.
+- **Antigravity / Gemini (2026-12-04 & 2026-12-12):** Beş algoritma ve veri/deney modüllerinin öğrenci tarafından anlaşılıp uygulanması sürecinde kavram rehberliği, kod inceleme, doğrulama testlerinin çalıştırılması, `plot_results.py` yardımcı betiğinin tamamlanması, `budget_selection.py`'nin proje çözücülerine entegre edilmesi, kuramsal/rapor taslaklarının derlenmesi, PDF çıktı üretimi ve canlı gösterim aracının hazırlanması.
 
 Tüm algoritma mantıkları, deneysel bulgular, robotik veri seçimi ve nihai değerlendirmeler öğrenci tarafından incelenmiş ve doğrulanmıştır.
